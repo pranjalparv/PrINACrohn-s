@@ -3,7 +3,7 @@
 An in silico protein-protein interaction network and pathway-crosstalk analysis of Crohn's disease proteins to identify hub proteins as candidate targets for halting disease progression.
 
 ---
-
+ 
 ## Rationale
 
 Crohn’s disease (CD) is a chronic, relapsing inflammatory bowel disease driven by genetic susceptibility, immune dysregulation, and impaired gut-microbiota handling.
