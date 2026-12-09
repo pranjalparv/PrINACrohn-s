@@ -6,7 +6,7 @@ An in silico protein-protein interaction network and pathway-crosstalk analysis 
  
 ## Rationale
 
-Crohn’s disease (CD) is a chronic, relapsing inflammatory bowel disease driven by genetic susceptibility, immune dysregulation, and impaired gut-microbiota handling.
+Crohn’s disease (CD) is a chronic, relapsing inflammatory bowel disease driven by genetic susceptibility, immune dysregulation, and impaired gut microbiota.
 
 GWAS have identified CD-associated genes, including NOD2, IL23R, ATG16L1, IRGM, and IRF5. However, their interactions and roles in disease-related pathways remain incompletely understood.
 
