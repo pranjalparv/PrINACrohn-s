@@ -1,0 +1,16 @@
+Rank	Protein	Degree	Betweenness Centrality	Stress	Closeness Centrality	Degree Hub	BC Hub	Stress Hub	KEGG Pathway Hub	Cross-Method Validated	Notes
+1	IL6	70	1.1642	47903	0.8750	YES	YES	YES	YES	YES	Top-ranked hub; 6/8 KEGG pathways; JAK-STAT and cytokine signalling central
+2	STAT1	64	0.3437	12911	1.0000	YES	YES	YES	YES	YES	Closeness = 1.0; 6/8 KEGG pathways; IFN signalling master regulator
+3	STAT3	65	0.3003	12358	1.0000	YES	YES	YES	NO	NO	Closeness = 1.0; JAK-STAT central node; co-activates with STAT1
+4	JAK1	65	0.3771	12651	0.6667	YES	YES	YES	YES	YES	JAK-STAT signalling kinase; secondary KEGG hub
+5	IL4	61	0.4103	21167	0.7812	YES	YES	YES	NO	NO	Th2 cytokine; IL-4/IL-13 axis; previously omitted - confirmed by all 3 metrics
+6	IFNG	68	0.1570	13996	0.8857	YES	NO	YES	NO	NO	IFN-gamma; Th1 effector cytokine; high degree and stress
+7	IL13	59	0.1748	15902	0.8214	YES	NO	YES	NO	NO	IL-4/IL-13 axis partner; Th2 effector cytokine
+8	IL22	57	0.1989	16385	0.7660	YES	NO	YES	NO	NO	Mucosal immunity; IL-10 family; epithelial barrier regulation
+9	IL10	63	0.1413	14668	0.8571	YES	NO	YES	NO	NO	Anti-inflammatory master regulator; high degree and stress
+10	IFNB1	62	0.1222	11808	0.8214	YES	NO	YES	NO	NO	Type I interferon; innate-adaptive bridge
+11	NOD2	34	0.4999	19271	0.7500	NO	YES	YES	NO	NO	Primary CD-associated gene; high bottleneck (BC) despite moderate degree; pathogen sensing
+12	IL18	47	0.2694	12441	0.7000	NO	YES	YES	NO	NO	Inflammasome product; high BC indicates bridging role between modules
+13	IL10RA	57	0.1068	13191	0.7761	YES	NO	YES	NO	NO	IL-10 receptor alpha; anti-inflammatory signalling conduit
+14	RELA	26	0.0798	3878	0.7778	NO	NO	NO	YES	NO	NF-κB subunit; regulatory/modulatory hub; below all topology thresholds
+15	IL12B	42	0.0567	6149	0.7000	NO	NO	NO	YES	NO	IL-12p40; Th1 polarisation; pathway crosstalk hub not topologically prominent
