@@ -22,11 +22,11 @@
 
 ### Step 1: Gene selection
 
-Thirteen primary CD-associated genes were selected. Each was mapped to its UniProt accession.
+Thirteen primary CD-associated genes were selected. Mapped each to its UniProt accession.
 
 ### Step 2: Interaction retrieval
 
-Binary interactions were retrieved from UniProt. IntAct, retaining interactions with an MI score above 0.65 and supported by more than one experimental detection method. This resulted in total 77 proteins as of then.
+Binary interactions were retrieved from UniProt. IntAct, retaining interactions with an MI score above 0.65 and supported by more than one experimental detection method. This resulted in a total of 77 proteins at that time.
 
 ### Step 3: Network construction
 
